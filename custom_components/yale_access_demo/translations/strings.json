@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yale Access Demo",
+        "description": "Add fixed synthetic examples. This demo does not connect to locks, bridges, accounts, or credentials."
+      }
+    },
+    "abort": {
+      "already_configured": "The demo is already configured."
+    }
+  }
+}
