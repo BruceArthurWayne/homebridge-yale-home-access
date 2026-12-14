@@ -1,0 +1,11 @@
+{
+  "domain": "yale_access_demo",
+  "name": "Yale Access Demo",
+  "version": "0.2.0",
+  "codeowners": [
+    "@BruceArthurWayne"
+  ],
+  "documentation": "https://github.com/BruceArthurWayne/homebridge-yale-home-access/blob/phase-2-simulator/docs/SIMULATION.md",
+  "iot_class": "calculated",
+  "integration_type": "helper"
+}
