@@ -1,12 +1,14 @@
 # homebridge-yale-home-access
 
-**Development branch** · [See the simulated dashboard and compatibility review](docs/SIMULATION.md). No live setup required to view the examples.
+**Development branch** · [View the simulated dashboard and compatibility notes](docs/SIMULATION.md). This is an experimental project, not a release.
 
-Experimental, unofficial work toward one access-management layer for Yale Home locks and multiple smart-home ecosystems. This project is not affiliated with, endorsed by, or supported by Yale or ASSA ABLOY.
+Unofficial work toward one access-management layer for Yale Home locks and multiple smart-home ecosystems. This project is not affiliated with, endorsed by, or supported by Yale or ASSA ABLOY.
 
 ## Current status
 
 **Proven:** Homebridge 2.5.1 hosts a proof-of-concept accessory built with HAP-NodeJS `AccessCodeManagement`. Apple Home recognises it as a lock and presents Manage Access. Adding a code in Apple Home reaches the plugin. The lock and codes are virtual: no Yale device or credential is changed.
+
+**Experimental simulation:** The `phase-2-ui-config-flow` branch adds a Home Assistant config-entry flow and 24 fixed synthetic sensors, plus a sample dashboard. It has no network client, Yale API calls, lock platform, or credential-write path. It has not yet been loaded or rendered in an isolated Home Assistant lab; see [validation steps](docs/SIMULATION.md).
 
 **Added, not yet run against a live Home Assistant account:** `scripts/yale_readonly.mjs` reads existing Home Assistant entities and recent state history using Home Assistant's REST API. It sends GET requests only. It does not log in to Yale, call Yale credential endpoints, or send lock commands. It masks numeric 4–8 digit states and returns only an allowlist of activity attributes.
 
@@ -48,7 +50,7 @@ A normal Google Wallet pass is not an NFC door key. Yale Dot is not Apple Home K
 
 ## Development
 
-The Homebridge POC is intentionally kept separate from the read-only Home Assistant reader. No credential-write path exists in this stage. HACS integration packaging and any real Yale credential writes are future work. Credential writes require explicit approval and a disposable test PIN before implementation or use.
+The Homebridge POC, read-only discovery script, and synthetic Home Assistant demo remain separate. The demo is not yet runtime-validated in Home Assistant or validated by HACS. Credential writes are outside this phase and require explicit approval and a disposable test PIN before implementation or use.
 
 ## License
 
