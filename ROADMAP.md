@@ -14,9 +14,9 @@
 - Record which metadata the supported Home Assistant integration does not expose.
 
 ## Phase 2 — Offline simulation and data coverage
-
-- Implemented [three synthetic doors and a read-only dashboard](docs/SIMULATION.md) with 24 sensors. Offline contract tests passed.
-- Next validate loading, entity IDs and dashboard rendering in an isolated Home Assistant lab. Then review HACS packaging.
+- Implemented three synthetic doors, 24 read-only sensors, a sample dashboard, and offline prototype checks.
+- Added a draft config-entry setup flow and HACS metadata on `phase-2-ui-config-flow`.
+- Pending: load in an isolated Home Assistant lab; confirm startup, entity IDs, and dashboard rendering; validate packaging with HACS.
 - Guest schedules and keypad outcomes are illustrative only. No enforcement or writes.
 
 ### Pending separate live read-only review
@@ -27,7 +27,7 @@
 - Keep account and activity output local and redact it before sharing.
 
 ## Phase 3 — Home Assistant integration design
-- Define a HACS-compatible integration that consumes supported Yale/Home Assistant data.
+- Design a separate read-only integration that consumes supported Yale/Home Assistant data.
 - Expose lock, door, battery, last operator, last method, and supported event data.
 - Keep all credential writes disabled until explicitly approved for a disposable test PIN.
 
