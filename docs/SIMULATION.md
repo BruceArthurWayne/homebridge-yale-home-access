@@ -1,6 +1,6 @@
 # Yale Access Lab
 
-**Simulation only** · Fixed example at 11:00. This table previews the three dashboard cards. No credentials are stored.
+**Simulation only** · Fixed examples for three doors and 24 read-only sensors. No credentials are stored; the integration does not connect to Yale, a bridge, or a lock.
 
 | Door | Lock / door | Battery | Guest / sample schedule | Keypad | Last attempt |
 |---|---|---|---|---|---|
@@ -8,22 +8,24 @@
 | Rear | Locked / closed | 12% | Unknown · expired window | Online | Keypad denied |
 | Spare | Unknown | Unknown | Unknown | Unknown | Unknown |
 
-The schedule and attempt are separate examples. A denial does not establish who tried to enter or why. Unknown data never implies a secured door. No timers, guest editing, keypad programming, or live updates are included.
+Schedules and attempts are separate examples. A denial does not establish who tried to enter or why. Unknown data never implies a secured door. No timers, guest editing, keypad programming, live updates, or lock controls are included.
 
-## Offline checks
+## Add the demo to an isolated Home Assistant lab
 
-Run `python tests/test_demo.py -v` with Python 3.10+ from the repository root. The tests substitute a minimal sensor interface and verify the example data and dashboard references. They cannot establish Home Assistant compatibility or rendering.
+Use a disposable Home Assistant instance with no devices or bridges.
 
-## Optional isolated lab setup
+1. Copy [the component](../custom_components/yale_access_demo) into the lab's `custom_components/yale_access_demo` folder.
+2. Restart the lab Home Assistant instance.
+3. In **Settings → Devices & services**, choose **Add integration**, then select **Yale Access Demo**.
+4. Confirm that 24 `sensor.yale_demo_*` entities appear.
+5. In a new empty dashboard, open the raw configuration editor and paste [the dashboard](../dashboards/simulation.yaml). JSON syntax is valid YAML.
+6. Check entity IDs if the lab already has matching names.
 
-Use a disposable Home Assistant instance with no devices or bridges. Copy [the component](../custom_components/yale_access_demo) into its config directory under custom_components/yale_access_demo. Add this entry under the lab's sensor list, avoiding duplicate keys.
+Remove the demo integration, dashboard, and component to retire the simulation. Do not install this branch in the live Home Assistant instance.
 
-```yaml
-sensor:
-  - platform: yale_access_demo
-```
+## Validation status
 
-Check configuration and restart only the lab. Confirm 24 sensor.yale_demo_* entities. In a new empty dashboard's raw configuration editor paste [the dashboard](../dashboards/simulation.yaml) (JSON syntax is valid YAML). Check entity IDs if the registry already contains similar names. Remove the lab dashboard, platform entry and component to retire the simulation. This is an experimental YAML platform, pending runtime and HACS validation.
+The UI setup flow and HACS metadata are drafted on the development branch. Runtime loading, entity IDs, dashboard rendering, and HACS validation still need an isolated Home Assistant lab. Offline checks from the earlier YAML prototype do not prove runtime compatibility for this config-entry version.
 
 ## Compatibility research
 
