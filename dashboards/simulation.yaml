@@ -1,0 +1,204 @@
+{
+  "title": "Yale Access Lab",
+  "views": [
+    {
+      "title": "Simulation",
+      "path": "simulation",
+      "cards": [
+        {
+          "type": "markdown",
+          "content": "## Simulated access · 11:00\nFixed examples only. Guest schedules and keypad results are illustrative. No door controls."
+        },
+        {
+          "type": "entities",
+          "title": "Front · Demo",
+          "show_header_toggle": false,
+          "entities": [
+            {
+              "entity": "sensor.yale_demo_front_lock",
+              "name": "Lock",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_front_door",
+              "name": "Door",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_front_battery",
+              "name": "Battery",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_front_guest",
+              "name": "Last identified guest",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_front_schedule",
+              "name": "Sample access window",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_front_keypad",
+              "name": "Keypad",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_front_method",
+              "name": "Last attempt via",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_front_result",
+              "name": "Attempt result",
+              "tap_action": {
+                "action": "none"
+              }
+            }
+          ]
+        },
+        {
+          "type": "entities",
+          "title": "Rear · Demo",
+          "show_header_toggle": false,
+          "entities": [
+            {
+              "entity": "sensor.yale_demo_rear_lock",
+              "name": "Lock",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_rear_door",
+              "name": "Door",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_rear_battery",
+              "name": "Battery",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_rear_guest",
+              "name": "Last identified guest",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_rear_schedule",
+              "name": "Sample access window",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_rear_keypad",
+              "name": "Keypad",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_rear_method",
+              "name": "Last attempt via",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_rear_result",
+              "name": "Attempt result",
+              "tap_action": {
+                "action": "none"
+              }
+            }
+          ]
+        },
+        {
+          "type": "entities",
+          "title": "Spare · Demo",
+          "show_header_toggle": false,
+          "entities": [
+            {
+              "entity": "sensor.yale_demo_spare_lock",
+              "name": "Lock",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_spare_door",
+              "name": "Door",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_spare_battery",
+              "name": "Battery",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_spare_guest",
+              "name": "Last identified guest",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_spare_schedule",
+              "name": "Sample access window",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_spare_keypad",
+              "name": "Keypad",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_spare_method",
+              "name": "Last attempt via",
+              "tap_action": {
+                "action": "none"
+              }
+            },
+            {
+              "entity": "sensor.yale_demo_spare_result",
+              "name": "Attempt result",
+              "tap_action": {
+                "action": "none"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
