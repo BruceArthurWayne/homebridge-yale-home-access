@@ -13,7 +13,13 @@
 - Do not call Yale credential endpoints or any write API.
 - Record which metadata the supported Home Assistant integration does not expose.
 
-## Phase 2 — Verify data coverage
+## Phase 2 — Offline simulation and data coverage
+
+- Implemented [three synthetic doors and a read-only dashboard](docs/SIMULATION.md) with 24 sensors. Offline contract tests passed.
+- Next validate loading, entity IDs and dashboard rendering in an isolated Home Assistant lab. Then review HACS packaging.
+- Guest schedules and keypad outcomes are illustrative only. No enforcement or writes.
+
+### Pending separate live read-only review
 - Run the reader against the existing Home Assistant Yale integration.
 - Compare entity results with the Yale Home app and the user's existing HA setup.
 - Record whether activity identifies keypad, tag/NFC, app/remote, manual, or auto-relock.
