@@ -1,7 +1,7 @@
 """UI setup for the local-only Yale Access Demo."""
 
+import voluptuous as vol
 from homeassistant import config_entries
-from homeassistant.core import callback
 
 from .const import DOMAIN
 
@@ -18,4 +18,4 @@ class YaleAccessDemoConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             self._abort_if_unique_id_configured()
             return self.async_create_entry(title="Yale Access Demo", data={})
 
-        return self.async_show_form(step_id="user", data_schema=config_entries.vol.Schema({}))
+        return self.async_show_form(step_id="user", data_schema=vol.Schema({}))
