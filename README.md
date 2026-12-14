@@ -1,5 +1,7 @@
 # homebridge-yale-home-access
 
+**Development branch** · [See the simulated dashboard and compatibility review](docs/SIMULATION.md). No live setup required to view the examples.
+
 Experimental, unofficial work toward one access-management layer for Yale Home locks and multiple smart-home ecosystems. This project is not affiliated with, endorsed by, or supported by Yale or ASSA ABLOY.
 
 ## Current status
