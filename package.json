@@ -1,0 +1,20 @@
+{
+  "name": "homebridge-yale-access-test",
+  "version": "0.1.0",
+  "description": "Experimental Yale Home access research: virtual HomeKit access codes and read-only Home Assistant discovery",
+  "main": "index.js",
+  "scripts": {
+    "yale:readonly": "node scripts/yale_readonly.mjs"
+  },
+  "keywords": [
+    "homebridge-plugin",
+    "homekit",
+    "yale-home",
+    "smart-lock",
+    "read-only"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
